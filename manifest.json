@@ -1,0 +1,27 @@
+{
+  "name": "ガッカツノート｜学級会の議題と話し合いの記録",
+  "short_name": "ガッカツノート",
+  "description": "議題箱：生徒から出た議題の案をためて、えらんで学級会へ。計画：議題・提案理由・めあて・話し合うこと（出し合う→比べ合う→まとめる）と時間配分、司会・副司会・黒板記録・ノート記録の役割（名簿から順番に自動）。当日：議長の台本を1段ずつ大きく表",
+  "id": "/gakkatsu-note/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
